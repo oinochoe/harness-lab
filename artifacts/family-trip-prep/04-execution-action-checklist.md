@@ -331,6 +331,6 @@
 
 ## 출발 전 앱 준비 ([124차] 2026-12-06)
 
-- [ ] Google Maps(맨해튼·브루클린 오프라인 지도) · 신한 SOL트래블(달러 충전) · Resy(12/27·12/28 예약 확인) · Airbnb(주소 캡처) · 아시아나 · eSIM 설치
-- [ ] 선택: MTA · Bloomberg Connects · 더라운지 · Mobile Passport Control(ESTA 재방문자만 대상, 제출은 착륙 후)
+- [x] ✅ [125차] 설치 완료 — Google Maps(맨해튼·브루클린 오프라인 지도) · 신한 SOL트래블(달러 충전) · Resy(12/27·12/28 예약 확인) · Airbnb(주소 캡처) · 아시아나 · eSIM 설치
+- [x] ✅ [125차] 설치 완료 — 선택: MTA · Bloomberg Connects · 더라운지 · Mobile Passport Control(ESTA 재방문자만 대상, 제출은 착륙 후)
 - Ticketmaster 앱은 한국 스토어에 없음 — 알라딘 티켓 2장은 지갑 추가 확인. 로그인·문자 인증은 한국에서 끝내기
